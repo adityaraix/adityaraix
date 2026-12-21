@@ -1,29 +1,105 @@
-# 👋 Aditya Rai here!
-[![Portfolio](https://img.shields.io/badge/Portfolio-%230077B5?style=flat&logo=Google%20Chrome&logoColor=white "Visit my portfolio")](https://www.adityaraix.com)
-[![Email](https://img.shields.io/badge/Email-%23D14836?style=flat&logo=Gmail&logoColor=white "Send me an email")](mailto:adityarai.rai21@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5?style=flat&logo=linkedin&logoColor=white "Connect on LinkedIn")](https://www.linkedin.com/in/adityaraix)
-[![GitHub](https://img.shields.io/badge/GitHub-%2312100E?style=flat&logo=github&logoColor=white "Follow on GitHub")](https://github.com/adityaraix) 
-<br><br>
-I build real-world products at the intersection of development, data, and design — all powered by a disciplined mindset shaped through daily training and creativity.
+```text
+     _       _ _ _         ____        _ 
+    / \   __| (_) |_ _   _|  _ \ __ _(_)
+   / _ \ / _` | | __| | | | |_) / _` | |
+  / ___ \ (_| | | |_| |_| |  _ < (_| | |
+ /_/   \_\__,_|_|\__|\__, |_| \_\__,_|_|
+                     |___/
+```
+
+\<p align="center">
+&#x20; \<samp>SOFTWARE ENGINEER \&nbsp; / \&nbsp; BUILDER \&nbsp; / \&nbsp; PROBLEM SOLVER\</samp>
+\</p>
+
+\<p align="center">
+&#x20; \<a href="[https://www.adityaraix.com](https://www.adityaraix.com)">PORTFOLIO\</a>
+&#x20; \&nbsp;·\&nbsp;
+&#x20; \<a href="[https://www.linkedin.com/in/adityaraix](https://www.linkedin.com/in/adityaraix)">LINKEDIN\</a>
+&#x20; \&nbsp;·\&nbsp;
+&#x20; \<a href="mailto\:adityarai.rai21\@gmail.com">EMAIL\</a>
+\</p>
 
 ---
 
-## 🛠️ **What I build**
+```text
+01  /  INTRODUCTION
+────────────────────────────────────────────────────────
 
-[![Machine Learning](https://img.shields.io/badge/Machine%20Learning-Python%2C%20TensorFlow%2C%20scikit--learn-%230075a9?style=for-the-badge&logo=python&logoColor=white "Explore my ML projects")](https://github.com/adityaraix?tab=repositories&q=machine+learning) <br>
-[![Full-stack Web Apps](https://img.shields.io/badge/Full--stack%20Web%20Apps-React.js%2C%20Node.js%2C%20REST%20APIs-%2361DAFB?style=for-the-badge&logo=react&logoColor=black "See my web app repos")](https://github.com/adityaraix?tab=repositories&q=web) <br>
-[![Data Visualization](https://img.shields.io/badge/Data%20Visualization-Tableau%2C%20Power%20BI%2C%20Matplotlib-%23E97627?style=for-the-badge&logo=tableau&logoColor=white "View my dashboards and visualizations")](https://github.com/adityaraix?tab=repositories&q=visualization) <br>
-[![UI/UX & Design](https://img.shields.io/badge/UI%2FUX%20%26%20Design-Figma%2C%20Adobe%20XD%2C%20Illustrator%2C%20Photoshop-%23F24E1E?style=for-the-badge&logo=figma&logoColor=white "See design work and prototypes")](https://www.adityaraix.com) 
+I build things that work, scale, and solve actual problems.
+
+Software engineer with a background in Data Science,
+working across full-stack development, backend systems,
+and applied machine learning.
+
+Interested in the intersection of engineering,
+intelligence, and thoughtful product design.
+
+Currently building. Constantly learning.
+Always looking for better ways to solve problems.
+```
+
+### 02 / ENGINEERING TOOLKIT
+
+```text
+LANGUAGES       TypeScript · JavaScript · Python · SQL
+
+FRONTEND        React · Next.js · Tailwind CSS
+
+BACKEND         Node.js · Express · FastAPI
+
+DATABASE        PostgreSQL · MongoDB · Prisma
+
+AI / DATA       Machine Learning · TensorFlow
+                Scikit-learn · Data Visualization
+
+INFRASTRUCTURE  AWS · Docker · Nginx · Git
+```
+
+### 03 / SELECTED INTERESTS
+
+```text
+[01]  FULL-STACK ENGINEERING
+      Building complete products, from interfaces
+      to APIs, databases, and system architecture.
+
+[02]  APPLIED AI & MACHINE LEARNING
+      Exploring intelligent systems and practical
+      applications of machine learning.
+
+[03]  SYSTEM DESIGN
+      Understanding how reliable, maintainable
+      and scalable software is engineered.
+
+[04]  EXPERIMENTAL BUILDING
+      Turning unconventional ideas into
+      functional products and prototypes.
+```
+
+### 04 / RESEARCH
+
+**Hybrid CNN–LSTM for Deepfake Detection**
+
+Research accepted at AITC 2025, with a Scopus-indexed publication.
+
+Exploring machine learning approaches to identifying manipulated media.
 
 ---
 
-## 🚀 **Current & recent highlights**
-- 🧠 Published research on **deepfake detection using hybrid CNN-LSTM** (accepted at AITC-2025, Scopus-indexed)
-- 🌱 Exploring ethical AI, NLP, and open-source contributions
+### 05 / CURRENTLY EXPLORING
 
-## 🤝 **Let's connect**
+- Backend architecture and scalable systems
+- Advanced full-stack engineering
+- Applied AI and intelligent applications
+- Data structures, algorithms and system design
 
 ---
 
-=> “From idea to impact, I build with discipline.” 💪
+### 06 / FIND ME
 
+\<p align="center">   \<a href="[https://github.com/adityaraix](https://github.com/adityaraix)">GitHub\</a>   \&nbsp; / \&nbsp;   \<a href="[https://www.adityaraix.com](https://www.adityaraix.com)">Website\</a>   \&nbsp; / \&nbsp;   \<a href="[https://www.linkedin.com/in/adityaraix](https://www.linkedin.com/in/adityaraix)">LinkedIn\</a>   \&nbsp; / \&nbsp;   \<a href="mailto\:adityarai.rai21\@gmail.com">Email\</a> \</p>
+
+\<p align="center">   \<samp>THINK DEEPLY. BUILD INTENTIONALLY. KEEP ITERATING.\</samp> \</p>
+
+\<p align="center">
+&#x20; \<sub>Aditya Rai · India\</sub>
+\</p>
