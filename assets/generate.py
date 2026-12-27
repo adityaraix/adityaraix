@@ -238,7 +238,7 @@ for n, l in [("about", "01 / about"), ("work", "02 / selected work"), ("stack", 
     rule(f"rule-{n}.svg", l)
 for n, l in [("portfolio", "portfolio"), ("linkedin", "linkedin"), ("email", "email me")]:
     button(n, l)
-card("nexaai", "NexaAI", ["Customer intelligence platform that brings", "support, communication and AI assistance", "into one workspace."], "FastAPI · Next.js · Celery", "open repo ↗", motif_chat)
+card("nexaai", "NexaAI", ["Customer intelligence platform that brings", "support, communication and AI assistance", "into one workspace."], "FastAPI · Next.js · Celery", "private · ask me", motif_chat)
 card("gatigrid", "GatiGrid", ["HRMS covering employee management,", "attendance, projects and workflows."], "NestJS · React · PostgreSQL", "private · ask me", motif_grid)
 card("waypoint", "Waypoint", ["Personal learning and productivity system", "with optional AI integration."], "Fastify · Prisma · Next.js", "private · ask me", motif_path)
 card("control", "Claude Control Center", ["Local dashboard for monitoring and", "managing Claude Code sessions."], "TypeScript · Node.js", "private · ask me", motif_radar)
