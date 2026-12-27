@@ -2,7 +2,7 @@
 
 <img src="./assets/hero.svg" width="100%" alt="AdityaRai: software engineer, full-stack developer, applied AI tinkerer">
 
-<a href="https://www.adityaraix.com"><img src="./assets/btn-portfolio.svg" width="200" alt="portfolio"></a>
+<a href="https://adityaraix.vercel.app/"><img src="./assets/btn-portfolio.svg" width="200" alt="portfolio"></a>
 <a href="https://www.linkedin.com/in/adityaraix"><img src="./assets/btn-linkedin.svg" width="200" alt="linkedin"></a>
 <a href="mailto:adityarai.rai21@gmail.com"><img src="./assets/btn-email.svg" width="200" alt="email"></a>
 
