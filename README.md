@@ -1,66 +1,48 @@
-
 <div align="center">
 
-```text
-    _       _ _ _         ____        _
-   / \   __| (_) |_ _   _|  _ \ __ _ (_)
-  / _ \ / _` | | __| | | | |_) / _` | |
- / ___ \ (_| | | |_| |_| |  _ < (_| | |
-/_/   \_\__,_|_|\__|\__, |_| \_\__,_|_|
-                    |___/
-```
+<img src="./assets/hero.svg" width="100%" alt="AdityaRai: software engineer, full-stack developer, applied AI tinkerer">
 
-**Software Engineer · Full-Stack Developer · AI Enthusiast**
-
-[Portfolio](https://www.adityaraix.com) · [LinkedIn](https://www.linkedin.com/in/adityaraix) · [Email](mailto:adityarai.rai21@gmail.com)
+<a href="https://www.adityaraix.com"><img src="./assets/btn-portfolio.svg" width="200" alt="portfolio"></a>
+<a href="https://www.linkedin.com/in/adityaraix"><img src="./assets/btn-linkedin.svg" width="200" alt="linkedin"></a>
+<a href="mailto:adityarai.rai21@gmail.com"><img src="./assets/btn-email.svg" width="200" alt="email"></a>
 
 </div>
 
----
+<img src="./assets/rule-about.svg" width="100%" alt="About">
 
-### About
+<img src="./assets/about.svg" width="100%" alt="I like software that solves real problems: full-stack engineering, backend architecture and applied AI. Research: Hybrid CNN-LSTM for Deepfake Detection, accepted at AITC 2025, Scopus-indexed publication.">
 
-I enjoy building software that solves real problems.
+<img src="./assets/rule-work.svg" width="100%" alt="Selected work">
 
-My work spans full-stack engineering, backend architecture, and applied AI — from developing complete products to experimenting with computer vision and intelligent systems.
+<p align="center">
+<a href="mailto:adityarai.rai21@gmail.com"><img src="./assets/card-nexaai.svg" width="49%" alt="NexaAI: customer intelligence platform. FastAPI, Next.js, Celery. Private, ask me."></a>
+<a href="mailto:adityarai.rai21@gmail.com"><img src="./assets/card-gatigrid.svg" width="49%" alt="GatiGrid: HRMS. NestJS, React, PostgreSQL. Private, ask me."></a>
+</p>
+<p align="center">
+<a href="mailto:adityarai.rai21@gmail.com"><img src="./assets/card-waypoint.svg" width="49%" alt="Waypoint: learning and productivity system. Fastify, Prisma, Next.js. Private, ask me."></a>
+<a href="mailto:adityarai.rai21@gmail.com"><img src="./assets/card-control.svg" width="49%" alt="Claude Control Center: dashboard for Claude Code sessions. TypeScript, Node.js. Private, ask me."></a>
+</p>
+<p align="center">
+<a href="mailto:adityarai.rai21@gmail.com"><img src="./assets/card-handfx.svg" width="49%" alt="handfx: hand tracking and gesture experiments. Python, OpenCV. Private, ask me."></a>
+<a href="https://github.com/adityaraix/architectural-spine"><img src="./assets/card-spine.svg" width="49%" alt="Architectural Spine: portfolio website. React, TypeScript, Vite. Open repository."></a>
+</p>
 
-I value good engineering, thoughtful design, and turning interesting ideas into working software.
+<details>
+<summary><code>ls ./archive</code> &nbsp;earlier experiments</summary>
+<br>
 
-### Selected Projects
+[Lung disease detection](https://github.com/adityaraix/Lung-Disease-Detection) · [Student performance](https://github.com/adityaraix/Student-performance-prediction) · [Premier League prediction](https://github.com/adityaraix/Premier-League-prediction) · [Bucher](https://github.com/adityaraix/Bucher) · [Token Way](https://github.com/adityaraix/token-way) · [GPT visualization](https://github.com/adityaraix/GPT-Visualization)
 
-| Project | Description | Stack |
-|---|---|---|
-| **NexaAI** | Customer intelligence platform combining support, communication and AI assistance. | FastAPI · Next.js · Celery |
-| **GatiGrid** | HRMS covering employee management, attendance, projects and workflows. | NestJS · React · PostgreSQL |
-| **Waypoint** | Personal learning and productivity system with optional AI integration. | Fastify · Prisma · Next.js |
-| **Claude Control Center** | Local dashboard for monitoring and managing Claude Code sessions. | TypeScript · Node.js |
-| **handfx** | Real-time hand tracking and gesture-based computer vision experiments. | Python · OpenCV |
-| **Architectural Spine** | Portfolio website built around an interactive scrolling experience. | React · TypeScript · Vite |
+</details>
 
-### Technologies
+<img src="./assets/rule-stack.svg" width="100%" alt="Stack">
 
-**Languages:** TypeScript, JavaScript, Python, SQL
+<img src="./assets/stack.svg" width="100%" alt="Languages: TypeScript, JavaScript, Python, SQL. Frontend: React, Next.js, Vite, Tailwind CSS. Backend: Node.js, Express, NestJS, Fastify, FastAPI, Celery. Data: PostgreSQL, MongoDB, Prisma. AI: TensorFlow, Scikit-learn, OpenCV, computer vision. Infra: Docker, AWS, Nginx, Git.">
 
-**Frontend:** React, Next.js, Tailwind CSS
-
-**Backend:** Node.js, Express, NestJS, FastAPI
-
-**Database:** PostgreSQL, MongoDB, Prisma
-
-**AI / ML:** Machine Learning, TensorFlow, Scikit-learn, Computer Vision
-
-**Infrastructure:** Docker, AWS, Git, Nginx
-
-### Research
-
-**Hybrid CNN–LSTM for Deepfake Detection**
-
-Research accepted at AITC 2025, with a Scopus-indexed publication.
-
----
+<br>
 
 <div align="center">
 
-*Think deeply. Build intentionally. Keep iterating.*
+<a href="mailto:adityarai.rai21@gmail.com"><img src="./assets/footer.svg" width="100%" alt="Got an idea worth building? Say hello."></a>
 
 </div>
