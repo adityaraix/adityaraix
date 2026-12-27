@@ -19,7 +19,7 @@
 <a href="mailto:adityarai.rai21@gmail.com"><img src="./assets/card-gatigrid.svg" width="49%" alt="GatiGrid: HRMS. NestJS, React, PostgreSQL. Private, ask me."></a>
 </p>
 <p align="center">
-<a href="mailto:adityarai.rai21@gmail.com"><img src="./assets/card-waypoint.svg" width="49%" alt="Waypoint: learning and productivity system. Fastify, Prisma, Next.js. Private, ask me."></a>
+<a href="https://github.com/adityaraix/Waypoint"><img src="./assets/card-waypoint.svg" width="49%" alt="Waypoint: learning and productivity system. Fastify, Prisma, Next.js. Open repository."></a>
 <a href="https://github.com/adityaraix/Claude-Control-Center"><img src="./assets/card-control.svg" width="49%" alt="Claude Control Center: dashboard for Claude Code sessions. TypeScript, Node.js. Open repository."></a>
 </p>
 <p align="center">
