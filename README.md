@@ -15,7 +15,7 @@
 <img src="./assets/rule-work.svg" width="100%" alt="Selected work">
 
 <p align="center">
-<a href="mailto:adityarai.rai21@gmail.com"><img src="./assets/card-nexaai.svg" width="49%" alt="NexaAI: customer intelligence platform. FastAPI, Next.js, Celery. Private, ask me."></a>
+<a href="https://github.com/adityaraix/CIS"><img src="./assets/card-nexaai.svg" width="49%" alt="NexaAI: customer intelligence platform. FastAPI, Next.js, Celery. Open repository."></a>
 <a href="mailto:adityarai.rai21@gmail.com"><img src="./assets/card-gatigrid.svg" width="49%" alt="GatiGrid: HRMS. NestJS, React, PostgreSQL. Private, ask me."></a>
 </p>
 <p align="center">
