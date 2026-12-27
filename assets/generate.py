@@ -239,8 +239,8 @@ for n, l in [("about", "01 / about"), ("work", "02 / selected work"), ("stack", 
 for n, l in [("portfolio", "portfolio"), ("linkedin", "linkedin"), ("email", "email me")]:
     button(n, l)
 card("nexaai", "CIS", ["Customer Intelligence Suite: AI-assisted", "support tickets, calls, knowledge base and", "analytics in one workspace."], "FastAPI · Next.js · Celery", "private · ask me", motif_chat)
-card("gatigrid", "GatiGrid", ["HRMS covering employee management,", "attendance, projects and workflows."], "NestJS · React · PostgreSQL", "private · ask me", motif_grid)
-card("waypoint", "Waypoint", ["Personal learning and productivity system", "with optional AI integration."], "Fastify · Prisma · Next.js", "open repo ↗", motif_path)
-card("control", "Claude Control Center", ["Local dashboard for monitoring and", "managing Claude Code sessions."], "TypeScript · Node.js", "open repo ↗", motif_radar)
+card("gatigrid", "GatiGrid", ["HRMS covering employee management,", "attendance, projects and workflows."], "NestJS · React · PostgreSQL", "side project", motif_grid)
+card("waypoint", "Waypoint", ["Personal learning and productivity system", "with optional AI integration."], "Fastify · Prisma · Next.js", "side project", motif_path)
+card("control", "Claude Control Center", ["Local dashboard for monitoring and", "managing Claude Code sessions."], "TypeScript · Node.js", "side project", motif_radar)
 card("handfx", "handfx", ["Real-time hand tracking and gesture-based", "computer vision experiments."], "Python · OpenCV", "private · ask me", motif_pinch)
-card("spine", "Architectural Spine", ["Portfolio website built around an", "interactive scrolling experience."], "React · TypeScript · Vite", "open repo ↗", motif_spine)
+card("spine", "Architectural Spine", ["Portfolio website built around an", "interactive scrolling experience."], "React · TypeScript · Vite", "side project", motif_spine)
